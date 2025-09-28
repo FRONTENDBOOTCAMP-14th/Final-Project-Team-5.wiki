@@ -1,9 +1,9 @@
 # 🌞 5늘 Wiki
 
-## 🌦 프로젝트 소개:  
+## 🌦 프로젝트 서비스 소개 
 - **팀명**: 5늘
 - **기간**: 2025년 09월 24일(수) ~ 2025년 10월 29일(수)  
-- **목표**: 
+- **목표**: 사용자 현재 위치 날씨를 기반으로 적절한 옷차림 추천을 제공하여 사용자들의 실생활에 필요한 서비스로 자리 잡기
 
 ## 🔰 팀원 소개
 | 김민지 | 안동원 | 윤정화 | 조석근 | 
@@ -12,6 +12,8 @@
 | <div align="center">개발자</div> | <div align="center">개발자</div> | <div align="center">개발자</div> | <div align="center">개발자</div> | 
 
 ## 🎯 프로젝트 목표
+- API 연동, 데이터 처리, supabase 등 백엔드 경험을 통해 개발 역량 강화
+- 리액트, Next.js 활용능력 향상
 
 
 ## 🛠 기술 스택
@@ -32,6 +34,25 @@
   
 ```
 🌞 **5늘**
+├── 📁 .vscode
+│   ├── extention.json
+│   └── settings.json
+├── 📁 src
+│   ├── 📁 app
+│   │   ├── fanicon.ico
+│   │   ├── globals.css
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+├── .gitignore
+├── .prettierrc
+├── bun.lock
+├── eslint.config.mjs
+├── next.config.ts
+├── package.json
+├── postcss.config.mjs
+├── pull_request_template.md
+├── README.md   
+└── tsconfig.json
               
 ```
 </details>
