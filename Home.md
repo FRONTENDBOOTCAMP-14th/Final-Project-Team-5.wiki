@@ -143,7 +143,7 @@
 </details>
 
 ## 🔗 주요 링크
-- **배포사이트**: 
+- **배포사이트**: [배포사이트](https://final-project-team-5-35xj6pvmd-icejacks-projects.vercel.app/)
 - **GitHub Repository**: [깃허브 레포](https://github.com/FRONTENDBOOTCAMP-14th/Final-Project-Team-5)
 - **Notion 문서**: [팀 노션 페이지](https://www.notion.so/5-27773873401a809f900fdb8997538b3e?source=copy_link)
 - **피그마 시안**: [피그마 시안](https://www.figma.com/design/lh07M4GQXyWqSh0JeTDNl4/weather-clothing?node-id=0-1&t=Rvx5ZngmZiR7lG9H-0)
