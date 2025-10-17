@@ -59,20 +59,79 @@
 <summary>폴더 구조 보기</summary>
   
 ```
-🌞 **5늘**
+🌞 5늘
+├── 📁 .next
 ├── 📁 .vscode
 │   ├── extention.json
 │   └── settings.json
+├── 📁 node_modules
+├── 🌐 public
 ├── 📁 src
+│   ├── 📁 @types
+│   │   └── global.d.ts
 │   ├── 📁 app
-│   │   ├── fanicon.ico
-│   │   ├── globals.css
+│   │   ├── 📁 api
+│   │   │   ├── 📁 location
+│   │   │   │   └── route.ts
+│   │   ├── 📁 auth
+│   │   │   ├── 📁 callback
+│   │   │   │   └── route.ts
+│   │   │   ├── 📁 setup
+│   │   │   │   └── page.tsx
+│   │   │   ├── 📁 signin
+│   │   │   │   └── page.tsx
+│   │   │   └── 📁 singup
+│   │   │   │   └── page.tsx
+│   │   ├── 📁 profile
+│   │   │   └── page.tsx
+│   │   ├── 📁 weather
+│   │   │   └── page.tsx
 │   │   ├── layout.tsx
 │   │   └── page.tsx
+│   ├── 📁 components
+│   │   ├── 📁 ui
+│   │   │   ├── Button.tsx
+│   │   │   ├── CodiList.tsx
+│   │   │   ├── FavoriteCodiList.tsx
+│   │   │   ├── FilterButton.tsx
+│   │   │   ├── Frame.tsx
+│   │   │   ├── ImageForm.tsx
+│   │   │   ├── ImageList.tsx
+│   │   │   ├── Input.tsx
+│   │   │   ├── Modal.tsx
+│   │   │   ├── MyCodiList.tsx
+│   │   │   ├── NavigationBar.tsx
+│   │   │   ├── Notification.tsx
+│   │   │   ├── OnboardingModal.tsx
+│   │   │   ├── ProfileSheet.tsx
+│   │   │   ├── ProfileTab.tsx
+│   │   │   ├── Section.tsx
+│   │   │   ├── SnsButton.tsx
+│   │   │   ├── Spinner.tsx
+│   │   │   └── WeatherDashboard.tsx
+│   │   └── index.ts
+│   ├── 📁 hooks
+│   │   ├── useGeoLocation.ts
+│   ├── 📁 libs
+│   │   ├── 📁 supabase
+│   │   │   ├── client.ts
+│   │   │   ├── codistore.ts
+│   │   │   ├── database.types.ts
+│   │   │   └── server.ts
+│   │   ├── getLocation.ts
+│   │   └── getWeather.ts
+│   ├── 📁 styles
+│   │   └── main.css
+│   ├── 📁 utils
+│   │   ├── getWeatherCondition.ts
+│   │   ├── index.ts
+│   │   └── tw.ts
+├── (.env.local)
 ├── .gitignore
 ├── .prettierrc
 ├── bun.lock
 ├── eslint.config.mjs
+├── next-env.d.ts
 ├── next.config.ts
 ├── package.json
 ├── postcss.config.mjs
@@ -87,7 +146,7 @@
 - **배포사이트**: 
 - **GitHub Repository**: [깃허브 레포](https://github.com/FRONTENDBOOTCAMP-14th/Final-Project-Team-5)
 - **Notion 문서**: [팀 노션 페이지](https://www.notion.so/5-27773873401a809f900fdb8997538b3e?source=copy_link)
-- **피그마 시안**: 
+- **피그마 시안**: [피그마 시안](https://www.figma.com/design/lh07M4GQXyWqSh0JeTDNl4/weather-clothing?node-id=0-1&t=Rvx5ZngmZiR7lG9H-0)
 
 ## 📋 Wiki 페이지 목록
 - **[Home](Home)** - 프로젝트 개요 (현재 페이지)
