@@ -2,18 +2,18 @@
 
 ## 프로젝트 Database 테이블
 
-<div align="center"><img width="900" height="600" alt="supabase-schema-ldienmsbfilcckzrsbwu" src="https://github.com/user-attachments/assets/74931a11-6746-4446-bcf6-63e46d51512b" /></div>
+<div align="center"><img width="900" height="600" alt="Image" src="https://github.com/user-attachments/assets/8d20e890-ae13-4857-9fb6-2932e189043c" /></div>
 
-### 🔑계정
+### 🔑프로필
 - 아이디
-- 이름
-- 비밀번호
-- 닉네임
-- 프로필 사진
-- 성별
-- 선호 키워드
 - 생성일자
+- 이메일
+- 이름
+- 프로필 사진
+- 변경일자
+- 성별
 - 프로필 설명(*'나를 소개합니다.'*)
+- 온보딩 모달창 확인유무(*최초 회원가입시에만 보이게 하기위함*)
 
 ### 📝게시글
 - 게시글 관리번호
@@ -22,7 +22,10 @@
 - 이미지
 - 작성내용
 - 키워드 (*착장을 나타내는 해시태그*)
+- 성별
+- 착장계절
 
 ### 🔖북마크
+- 북마크 관리번호
 - 아이디 <외래키>
 - 게시글 관리번호 <외래키>
