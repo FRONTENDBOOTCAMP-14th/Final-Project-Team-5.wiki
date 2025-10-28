@@ -2,7 +2,7 @@
 
 ## 프로젝트 Database 테이블
 
-<div align="center"><img width="900" height="600" alt="Image" src="https://github.com/user-attachments/assets/8d20e890-ae13-4857-9fb6-2932e189043c" /></div>
+<div align="center"><img width="900" height="600" alt="Image" src="https://github.com/user-attachments/assets/cdfc56d4-c69c-4c86-9183-19d0a569806b" /></div>
 
 ### 🔑프로필
 - 아이디
@@ -13,7 +13,7 @@
 - 변경일자
 - 성별
 - 프로필 설명(*'나를 소개합니다.'*)
-- 온보딩 모달창 확인유무(*최초 회원가입시에만 보이게 하기위함*)
+- 온보딩 모달창 확인유무(*최초 회원가입시에만 보이게 하기위함 - false: 온보딩 모달 표시 / true: 온보딩 모달 표시 안 함*)
 
 ### 📝게시글
 - 게시글 관리번호
