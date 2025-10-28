@@ -2,7 +2,7 @@
 
 ## 프로젝트 Database 테이블
 
-<div align="center"><img width="900" height="600" alt="Image" src="https://github.com/user-attachments/assets/cdfc56d4-c69c-4c86-9183-19d0a569806b" /></div>
+<div align="center"><img width="900" height="600" alt="Image" src="https://github.com/user-attachments/assets/244b5220-2d84-4c5a-a675-7b7de8499925" /></div>
 
 ### 🔑프로필
 - 아이디
